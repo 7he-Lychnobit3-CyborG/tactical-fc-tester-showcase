@@ -23,7 +23,20 @@ The universal version switches between two controller families:
 • **Stabilisation test:** start and end controls with roll, nose and yaw indicators<br>
 • **Link status and event log:** connection details, errors, uptime and system messages
 
-## Variants
+## AEROSCOPE: latest version
+The newest generation of the tester, rebuilt as the **AEROSCOPE** diagnostic console with a live 3D airframe view that mirrors the drone's orientation and motor output, alongside an artificial horizon, motor array, IMU scope and a guided stabilisation test.
+
+![AEROSCOPE console in demo mode](aeroscope-console.png)
+
+[▶ Watch the AEROSCOPE demo (30 s, no audio)](aeroscope-demo.mp4)
+
+• **Airframe status:** 3D model with live orientation, nose marker and per-motor output<br>
+• **System readiness:** link, attitude, IMU, motor outputs, gyro and accelerometer, I2C errors<br>
+• **Stabilisation test:** guided roll, nose and yaw checks with a live target scope<br>
+• **IMU scope:** gyro rate and acceleration traces<br>
+• **Telemetry:** voltage, current, consumption, signal strength, altitude and vertical speed
+
+## Earlier variants
 
 ### FPV flight controller tester (MSP)
 ![FPV FC tester in demo mode](fpv-fc-tester.png)
