@@ -28,7 +28,7 @@ The newest generation of the tester, rebuilt as the **AEROSCOPE** diagnostic con
 
 ![AEROSCOPE console in demo mode](aeroscope-console.png)
 
-[▶ Watch the AEROSCOPE demo (30 s, no audio)](aeroscope-demo.mp4)
+![AEROSCOPE demo (30 s, demo mode)](aeroscope-demo.gif)
 
 • **Airframe status:** 3D model with live orientation, nose marker and per-motor output<br>
 • **System readiness:** link, attitude, IMU, motor outputs, gyro and accelerometer, I2C errors<br>
